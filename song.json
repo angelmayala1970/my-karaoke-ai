@@ -116,7 +116,9 @@
           "word": "mien"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Tu mirada esquivaba la mía"
+      }
     },
     {
       "start": 32.1,
@@ -149,7 +151,9 @@
           "word": "chagrin"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Como un ladrón de penas"
+      }
     },
     {
       "start": 38.52,
@@ -182,22 +186,29 @@
           "word": "le"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Tus manos temblaban en la"
+      }
     },
     {
       "start": 41.24,
       "end": 46.82,
-      "text": "noir Mais refusait de me voir",
+      "text": "noir, mais tu refusais de me voir",
       "words": [
         {
           "start": 41.24,
           "end": 41.76,
-          "word": "noir"
+          "word": "noir,"
         },
         {
           "start": 41.76,
+          "end": 43.13,
+          "word": "mais"
+        },
+        {
+          "start": 43.13,
           "end": 44.5,
-          "word": "Mais"
+          "word": "tu"
         },
         {
           "start": 44.5,
@@ -220,7 +231,9 @@
           "word": "voir"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "oscuridad, pero no querías verme"
+      }
     },
     {
       "start": 48.28,
@@ -258,12 +271,14 @@
           "word": "un"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Y comprendí sin una sola"
+      }
     },
     {
       "start": 51.14,
       "end": 56.08,
-      "text": "mot Que tu partais déjà trop",
+      "text": "mot que tu partais déjà trop tôt",
       "words": [
         {
           "start": 51.14,
@@ -273,7 +288,7 @@
         {
           "start": 51.68,
           "end": 52.9,
-          "word": "Que"
+          "word": "que"
         },
         {
           "start": 52.9,
@@ -292,11 +307,18 @@
         },
         {
           "start": 55.58,
-          "end": 56.08,
+          "end": 55.83,
           "word": "trop"
+        },
+        {
+          "start": 55.83,
+          "end": 56.08,
+          "word": "tôt"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "palabra que ya te ibas demasiado pronto"
+      }
     },
     {
       "start": 57.98,
@@ -334,12 +356,14 @@
           "word": "de"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Había algo"
+      }
     },
     {
       "start": 61.32,
       "end": 67.04,
-      "text": "cassé Tant ta façon de m'embrasser",
+      "text": "cassé dans ta façon de m'embrasser",
       "words": [
         {
           "start": 61.32,
@@ -349,7 +373,7 @@
         {
           "start": 62.74,
           "end": 64.44,
-          "word": "Tant"
+          "word": "dans"
         },
         {
           "start": 64.44,
@@ -377,7 +401,9 @@
           "word": "'embrasser"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "roto en tu manera de besarme"
+      }
     },
     {
       "start": 68.22,
@@ -410,12 +436,14 @@
           "word": "prononcé"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Como un adiós mal pronunciado"
+      }
     },
     {
       "start": 71.96,
       "end": 75.28,
-      "text": "Que nous ne pas avouer",
+      "text": "Que nous n'osions pas avouer",
       "words": [
         {
           "start": 71.96,
@@ -430,7 +458,7 @@
         {
           "start": 73.86,
           "end": 74.06,
-          "word": "ne"
+          "word": "n'osions"
         },
         {
           "start": 74.06,
@@ -443,7 +471,9 @@
           "word": "avouer"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Que no nos atrevíamos a confesar"
+      }
     },
     {
       "start": 77.3,
@@ -481,7 +511,9 @@
           "word": "retourner"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Te fuiste sin mirar atrás"
+      }
     },
     {
       "start": 82.04,
@@ -524,7 +556,9 @@
           "word": "compté"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Como si nunca hubiera importado"
+      }
     },
     {
       "start": 86.84,
@@ -552,7 +586,9 @@
           "word": "nuits,"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Como si nuestras noches,"
+      }
     },
     {
       "start": 89.52,
@@ -595,7 +631,9 @@
           "word": "vent"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "nuestros juramentos fueran solo viento"
+      }
     },
     {
       "start": 96.7,
@@ -623,7 +661,9 @@
           "word": "reste"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Y yo me quedo"
+      }
     },
     {
       "start": 99.08,
@@ -656,7 +696,9 @@
           "word": "condamné"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "inmóvil, en un amor condenado"
+      }
     },
     {
       "start": 105.32,
@@ -684,7 +726,9 @@
           "word": "sans"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Amándote sin"
+      }
     },
     {
       "start": 108.9,
@@ -717,7 +761,9 @@
           "word": "jour"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "reciprocidad, muriendo cada día"
+      }
     },
     {
       "start": 116.48,
@@ -755,7 +801,9 @@
           "word": "toi"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Las paredes se acuerdan de ti"
+      }
     },
     {
       "start": 119.5,
@@ -798,12 +846,14 @@
           "word": "moi"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "De tu risa en lo más profundo de mí"
+      }
     },
     {
       "start": 126.1,
       "end": 128.16,
-      "text": "Mais tout ça ne faut",
+      "text": "Mais tout ça ne vaut rien",
       "words": [
         {
           "start": 126.1,
@@ -827,11 +877,18 @@
         },
         {
           "start": 127.76,
+          "end": 127.96,
+          "word": "vaut"
+        },
+        {
+          "start": 127.96,
           "end": 128.16,
-          "word": "faut"
+          "word": "rien"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Pero todo eso ya no vale nada"
+      }
     },
     {
       "start": 128.16,
@@ -869,7 +926,9 @@
           "word": "absent"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "ahora, hasta mi corazón está ausente"
+      }
     },
     {
       "start": 135.04,
@@ -907,12 +966,14 @@
           "word": "rues"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Camino solo por nuestras calles"
+      }
     },
     {
       "start": 139.4,
       "end": 143.6,
-      "text": "Où ton nombre s'est perdu",
+      "text": "Où ton ombre s'est perdue",
       "words": [
         {
           "start": 139.4,
@@ -927,7 +988,7 @@
         {
           "start": 140.84,
           "end": 141.9,
-          "word": "nombre"
+          "word": "ombre"
         },
         {
           "start": 141.9,
@@ -942,10 +1003,12 @@
         {
           "start": 142.84,
           "end": 143.6,
-          "word": "perdu"
+          "word": "perdue"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Donde tu sombra se perdió"
+      }
     },
     {
       "start": 145.1,
@@ -983,7 +1046,9 @@
           "word": "toi"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Cada paso me habla de ti"
+      }
     },
     {
       "start": 148.64,
@@ -1026,7 +1091,9 @@
           "word": "là"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Pero tú ya no estás aquí"
+      }
     },
     {
       "start": 155.0,
@@ -1054,7 +1121,9 @@
           "word": "ton"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Y repito tu"
+      }
     },
     {
       "start": 158.02,
@@ -1087,7 +1156,9 @@
           "word": "illusion"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "nombre como una última ilusión"
+      }
     },
     {
       "start": 165.0,
@@ -1125,7 +1196,9 @@
           "word": "écho"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Pero se rompe en un eco"
+      }
     },
     {
       "start": 167.76,
@@ -1168,7 +1241,9 @@
           "word": "froid"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "En el vacío demasiado grande, demasiado frío"
+      }
     },
     {
       "start": 174.5,
@@ -1206,7 +1281,9 @@
           "word": "retourner"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Te fuiste sin mirar atrás"
+      }
     },
     {
       "start": 179.02,
@@ -1249,7 +1326,9 @@
           "word": "compté"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Como si nunca hubiera importado"
+      }
     },
     {
       "start": 183.82,
@@ -1277,7 +1356,9 @@
           "word": "nuits,"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Como si nuestras noches,"
+      }
     },
     {
       "start": 186.28,
@@ -1320,7 +1401,9 @@
           "word": "vent"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "nuestros juramentos fueran solo viento"
+      }
     },
     {
       "start": 193.38,
@@ -1348,7 +1431,9 @@
           "word": "reste"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Y yo me quedo"
+      }
     },
     {
       "start": 196.06,
@@ -1381,7 +1466,9 @@
           "word": "condamné"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "inmóvil, en un amor condenado"
+      }
     },
     {
       "start": 203.38,
@@ -1409,7 +1496,9 @@
           "word": "sans"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Amándote sin"
+      }
     },
     {
       "start": 205.84,
@@ -1442,7 +1531,9 @@
           "word": "jour"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "reciprocidad, muriendo cada día"
+      }
     },
     {
       "start": 213.42,
@@ -1485,7 +1576,9 @@
           "word": "respires"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Dime, ¿respiras"
+      }
     },
     {
       "start": 216.82,
@@ -1528,17 +1621,19 @@
           "word": "corps"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "todavía cuando piensas en mi cuerpo?"
+      }
     },
     {
       "start": 223.14,
       "end": 227.64,
-      "text": "Où suis-je déjà effacé Comme",
+      "text": "Ou suis-je déjà effacé comme",
       "words": [
         {
           "start": 223.14,
           "end": 223.94,
-          "word": "Où"
+          "word": "Ou"
         },
         {
           "start": 223.94,
@@ -1563,15 +1658,17 @@
         {
           "start": 226.28,
           "end": 227.64,
-          "word": "Comme"
+          "word": "comme"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "¿O ya he sido borrado, como"
+      }
     },
     {
       "start": 227.64,
       "end": 231.64,
-      "text": "une page qu'on a brûlé",
+      "text": "une page qu'on a brûlée",
       "words": [
         {
           "start": 227.64,
@@ -1601,10 +1698,12 @@
         {
           "start": 230.16,
           "end": 231.64,
-          "word": "brûlé"
+          "word": "brûlée"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "una página que han quemado?"
+      }
     },
     {
       "start": 232.64,
@@ -1647,7 +1746,9 @@
           "word": "Mais"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Te fuiste sin mirar atrás, pero"
+      }
     },
     {
       "start": 238.44,
@@ -1695,7 +1796,9 @@
           "word": "'oublier"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "yo no supe olvidarte"
+      }
     },
     {
       "start": 242.64,
@@ -1743,7 +1846,9 @@
           "word": "sentence"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Vivo con tu ausencia como una condena"
+      }
     },
     {
       "start": 251.26,
@@ -1776,7 +1881,9 @@
           "word": "est"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Y aunque todo haya"
+      }
     },
     {
       "start": 254.48,
@@ -1809,17 +1916,19 @@
           "word": "infini"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "terminado, sigues siendo mi infinito"
+      }
     },
     {
       "start": 260.1,
       "end": 270.38,
-      "text": "Mon blessure, mon détour Mon éterne amour",
+      "text": "Ma blessure, mon détour, mon éternel amour",
       "words": [
         {
           "start": 260.1,
           "end": 261.08,
-          "word": "Mon"
+          "word": "Ma"
         },
         {
           "start": 261.08,
@@ -1834,17 +1943,17 @@
         {
           "start": 264.06,
           "end": 265.22,
-          "word": "détour"
+          "word": "détour,"
         },
         {
           "start": 265.22,
           "end": 267.7,
-          "word": "Mon"
+          "word": "mon"
         },
         {
           "start": 267.7,
           "end": 268.44,
-          "word": "éterne"
+          "word": "éternel"
         },
         {
           "start": 268.44,
@@ -1852,7 +1961,9 @@
           "word": "amour"
         }
       ],
-      "translations": {}
+      "translations": {
+        "es": "Mi herida, mi desvío, mi amor eterno"
+      }
     }
   ]
 }
