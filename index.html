@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#170e2a"><title>My Karaoke AI V5.7.2</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#170e2a"><title>My Karaoke AI V5.7.3</title>
 <style>
 :root{color-scheme:dark;--bg:#170e2a;--panel:#281741;--pink:#f0b1ff;--muted:#baa8d5;--violet:#a05cf0}*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:radial-gradient(ellipse at 50% 0,#33204d 0%,var(--bg) 58%);color:#fff;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}main{max-width:760px;margin:auto;min-height:100dvh;display:flex;flex-direction:column;padding:12px 12px calc(18px + env(safe-area-inset-bottom))}header{text-align:center;flex:none}h1{font-size:clamp(21px,5vw,29px);margin:0;color:var(--pink);letter-spacing:.6px}.tag{font-size:11px;color:#c9b2e8;margin:3px 0}.mic{font-size:27px;margin:5px 0}.song{font-weight:750;font-size:17px;margin:0}.artist{color:#c9b2e8;font-size:12px;margin:2px 0 9px}.switches{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-bottom:10px}.switches button{border:1px solid #76589a;border-radius:30px;background:#27183e;color:white;padding:9px 12px;font-size:12px;cursor:pointer}.switches button.active{background:#9450d5;border-color:#9450d5;font-weight:700}#lyrics{flex:1;min-height:100px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#76518d transparent;overscroll-behavior:contain;padding:6px 8px 14px;text-align:center;mask-image:linear-gradient(to bottom,transparent 0,#000 7%,#000 92%,transparent 100%)}.line{font-size:clamp(21px,5.8vw,31px);line-height:1.34;color:#9076b4;padding:12px 2px;margin:7px 0 17px;transition:color .2s,transform .2s}.line.current{color:#fff;font-weight:700;text-shadow:0 0 18px #ae66f08c}.word{transition:color .08s}.line.current .word.sung{color:#edb1ff}.translation{font-size:clamp(14px,3.7vw,17px);color:#d4b4f0;line-height:1.35;margin-top:8px;font-weight:400;text-shadow:none}.translation:empty{display:none}.translation.hidden{display:none}.player-panel{flex:none;background:linear-gradient(180deg,#302047,#221534);border:1px solid #6d4c87;border-radius:22px;padding:12px 14px 10px;box-shadow:0 -8px 30px #10091e88}.timeline{display:flex;align-items:center;gap:9px;color:#ddd0ee;font-size:12px;font-variant-numeric:tabular-nums}.timeline input{flex:1;min-width:0;accent-color:#ce8cff;height:22px;cursor:pointer}.controls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:5px;margin-top:6px}.control{background:#493061;border:1px solid #775397;color:#fff;border-radius:15px;min-height:57px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;font-size:10px;cursor:pointer;touch-action:manipulation}.control .symbol{font-size:24px;line-height:1.1}.control.primary{background:#a460e2;border-color:#bd82f3;min-height:62px}.control:active{transform:scale(.97)}.foot{display:flex;justify-content:space-between;gap:8px;color:#b7a1cf;font-size:10px;margin-top:8px}.status{color:#d6b8ef;text-align:right}@media(max-height:680px){.mic{margin:1px 0}.switches{margin-bottom:4px}.line{padding:6px 2px;margin:4px 0 9px}.player-panel{padding:8px 10px}.control{min-height:48px}.control.primary{min-height:52px}}
 
@@ -28,7 +28,7 @@ header{flex:0 0 auto}
 #playerView header{flex:none}#playerView #lyrics{flex:1 1 0}
 /* V5.6 */
 .inline-mic{font-size:.7em;vertical-align:middle}.song{color:#d5a4f5;margin-top:6px}.translation{font-size:clamp(17px,4.45vw,20px);transition:color .2s;font-weight:400}.line.current .translation{color:#8de8dc;font-weight:700;text-shadow:0 0 12px #8de8dc44}.airplay-icon{width:25px;height:25px;display:block}.player-nav{flex:none}main{padding-top:calc(8px + env(safe-area-inset-top))}
-/* V5.7.2: compact display selector; portrait retains V5.6 dimensions. */
+/* V5.7.3: compact display selector; portrait retains V5.6 dimensions. */
 #albumBreadcrumb{flex:1;min-width:0}
 .view-modes{display:flex;flex:none;gap:4px;margin-left:auto}
 .player-nav .view-mode{width:30px;height:28px;padding:4px;display:grid;place-items:center;border-radius:9px;touch-action:manipulation}
@@ -51,7 +51,7 @@ body[data-view="tv"] .player-panel{max-width:1000px;align-self:center}
  body[data-view="tv"] .foot{margin-top:3px}
 }
 
-/* V5.7.2: compact TV controls only. */
+/* V5.7.3: compact TV controls only. */
 body[data-view="tv"] .player-panel{padding:4px 10px 4px;margin-top:3px;border-radius:14px}
 body[data-view="tv"] .timeline{font-size:11px;gap:7px}
 body[data-view="tv"] .timeline input{height:16px;margin-block:0}
@@ -60,6 +60,30 @@ body[data-view="tv"] .control,body[data-view="tv"] .control.primary{min-height:2
 body[data-view="tv"] .control .symbol{font-size:17px;line-height:1}
 body[data-view="tv"] .airplay-icon{width:17px;height:17px}
 body[data-view="tv"] .foot{margin-top:2px;font-size:9px;line-height:1.1}
+
+/* V5.7.3: TV-only compact chrome; preserve lyric font sizes. */
+body[data-view="tv"] #playerView .player-nav{margin-bottom:2px;gap:5px}
+body[data-view="tv"] #playerView .player-nav button{padding:3px 8px;font-size:10px}
+body[data-view="tv"] #playerView .player-nav .view-mode{width:28px;height:25px;padding:2px}
+body[data-view="tv"] #playerView .player-nav span{font-size:10px}
+body[data-view="tv"] #playerView header{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:3px 12px;padding:0 2px 2px}
+body[data-view="tv"] #playerView header h1{font-size:clamp(12px,1.8vw,23px);line-height:1.15}
+body[data-view="tv"] #playerView header .tag{display:none}
+body[data-view="tv"] #playerView header .song{font-size:clamp(12px,1.8vw,22px);margin:0;line-height:1.15}
+body[data-view="tv"] #playerView header .artist{font-size:11px;margin:0}
+body[data-view="tv"] #playerView .switches{margin:0;gap:4px}
+body[data-view="tv"] #playerView .switches button{font-size:10px;padding:3px 8px;line-height:1.15}
+body[data-view="tv"] #playerView .player-panel{padding:3px 8px 3px;margin-top:2px;border-radius:10px}
+body[data-view="tv"] #playerView .timeline{font-size:10px;gap:5px}
+body[data-view="tv"] #playerView .timeline input{height:12px}
+body[data-view="tv"] #playerView .controls{margin-top:1px;gap:4px}
+body[data-view="tv"] #playerView .control,body[data-view="tv"] #playerView .control.primary{min-height:24px;padding:2px 4px;font-size:9px;gap:4px;border-radius:7px}
+body[data-view="tv"] #playerView .control .symbol{font-size:14px}
+body[data-view="tv"] #playerView .airplay-icon{width:14px;height:14px}
+body[data-view="tv"] #playerView .foot{font-size:8px;margin-top:1px}
+body[data-view="tv"] #lyrics{padding-top:2px;padding-bottom:4px;mask-image:none}
+body[data-view="tv"] #lyrics .line{padding-top:3px;padding-bottom:3px;margin-top:3px;margin-bottom:7px}
+body[data-view="tv"] #lyrics .translation{margin-top:3px}
 </style></head><body><main>
 <section id="library" aria-label="Biblioteca de karaoke"><div class="library-top"><div class="mic">🎤</div><h1>MY KARAOKE AI</h1><div class="tag">Sing. Learn. Feel the music.</div><h2 id="libraryTitle">Selecciona un artista</h2><p id="libraryHint">Tu biblioteca musical</p></div><div id="libraryItems"></div></section>
 <div id="playerView" hidden><div class="player-nav"><button type="button" id="toSongs">‹ Canciones</button><span id="albumBreadcrumb"></span><div class="view-modes" role="group" aria-label="Modo de visualización">
@@ -73,7 +97,7 @@ body[data-view="tv"] .foot{margin-top:2px;font-size:9px;line-height:1.1}
 <button class="control primary" id="play" type="button"><span class="symbol" id="playSymbol" aria-hidden="true">&#9654;</span><span id="playLabel">Play</span></button>
 <button class="control" id="forward" type="button"><span class="symbol" aria-hidden="true">&#8631;</span><span>+10 s</span></button>
 <button class="control" id="airplay" type="button"><span class="symbol" aria-hidden="true"><svg class="airplay-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 17H3V4h18v13h-4"/><path d="m12 14 6 7H6z"/></svg></span><span>AirPlay</span></button>
-</div><div class="foot"><span>MY KARAOKE AI &middot; V5.7.2</span><span id="status" class="status">Listo para cantar &#127926;</span></div></div>
+</div><div class="foot"><span>MY KARAOKE AI &middot; V5.7.3</span><span id="status" class="status">Listo para cantar &#127926;</span></div></div>
 <audio id="player" preload="metadata" x-webkit-airplay="allow" playsinline webkit-playsinline src="song.m4a"></audio>
 </div></main><script>
 (()=>{'use strict';
