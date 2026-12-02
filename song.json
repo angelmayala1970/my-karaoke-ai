@@ -94,3 +94,1841 @@
           "word": "regard",
           "start": 30.158,
           "end": 31.038
+        },
+        {
+          "word": "fuyait",
+          "start": 31.079,
+          "end": 31.559
+        },
+        {
+          "word": "le",
+          "start": 31.579,
+          "end": 31.719
+        },
+        {
+          "word": "mien",
+          "start": 31.739,
+          "end": 31.879
+        }
+      ],
+      "translations": {
+        "es": "Tu mirada esquivaba la mía",
+        "en": "Your eyes avoided mine"
+      }
+    },
+    {
+      "start": 34.026,
+      "end": 39.452,
+      "text": "Comme un voleur de chagrin",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 34.026,
+          "end": 34.386
+        },
+        {
+          "word": "un",
+          "start": 34.446,
+          "end": 34.687
+        },
+        {
+          "word": "voleur",
+          "start": 34.707,
+          "end": 34.907
+        },
+        {
+          "word": "de",
+          "start": 34.947,
+          "end": 35.167
+        },
+        {
+          "word": "chagrin",
+          "start": 35.187,
+          "end": 39.452
+        }
+      ],
+      "translations": {
+        "es": "Como un ladrón de penas",
+        "en": "Like a thief of sorrow"
+      }
+    },
+    {
+      "start": 39.492,
+      "end": 44.357,
+      "text": "Tes mains tremblaient dans le noir",
+      "words": [
+        {
+          "word": "Tes",
+          "start": 39.492,
+          "end": 39.752
+        },
+        {
+          "word": "mains",
+          "start": 39.792,
+          "end": 40.032
+        },
+        {
+          "word": "tremblaient",
+          "start": 40.072,
+          "end": 40.953
+        },
+        {
+          "word": "dans",
+          "start": 40.973,
+          "end": 41.153
+        },
+        {
+          "word": "le",
+          "start": 41.193,
+          "end": 41.293
+        },
+        {
+          "word": "noir",
+          "start": 41.353,
+          "end": 44.357
+        }
+      ],
+      "translations": {
+        "es": "Tus manos temblaban en la oscuridad",
+        "en": "Your hands trembled in the dark"
+      }
+    },
+    {
+      "start": 44.397,
+      "end": 49.222,
+      "text": "Mais refusaient de me voir",
+      "words": [
+        {
+          "word": "Mais",
+          "start": 44.397,
+          "end": 44.637
+        },
+        {
+          "word": "refusaient",
+          "start": 44.677,
+          "end": 45.838
+        },
+        {
+          "word": "de",
+          "start": 45.858,
+          "end": 46.058
+        },
+        {
+          "word": "me",
+          "start": 46.078,
+          "end": 46.259
+        },
+        {
+          "word": "voir",
+          "start": 46.339,
+          "end": 49.222
+        }
+      ],
+      "translations": {
+        "es": "Pero se negaban a verme",
+        "en": "But refused to see me"
+      }
+    },
+    {
+      "start": 49.302,
+      "end": 52.805,
+      "text": "Et j'ai compris sans un mot",
+      "words": [
+        {
+          "word": "Et",
+          "start": 49.302,
+          "end": 49.422
+        },
+        {
+          "word": "j'ai",
+          "start": 49.462,
+          "end": 49.682
+        },
+        {
+          "word": "compris",
+          "start": 49.722,
+          "end": 50.643
+        },
+        {
+          "word": "sans",
+          "start": 50.743,
+          "end": 50.983
+        },
+        {
+          "word": "un",
+          "start": 51.063,
+          "end": 51.284
+        },
+        {
+          "word": "mot",
+          "start": 51.344,
+          "end": 52.805
+        }
+      ],
+      "translations": {
+        "es": "Y comprendí sin una palabra",
+        "en": "And I understood without a word"
+      }
+    },
+    {
+      "start": 52.845,
+      "end": 56.049,
+      "text": "Que tu partais déjà trop",
+      "words": [
+        {
+          "word": "Que",
+          "start": 52.845,
+          "end": 53.065
+        },
+        {
+          "word": "tu",
+          "start": 53.106,
+          "end": 53.326
+        },
+        {
+          "word": "partais",
+          "start": 53.366,
+          "end": 55.228
+        },
+        {
+          "word": "déjà",
+          "start": 55.268,
+          "end": 55.808
+        },
+        {
+          "word": "trop",
+          "start": 55.868,
+          "end": 56.049
+        }
+      ],
+      "translations": {
+        "es": "Que ya te alejabas demasiado",
+        "en": "That you were already drifting too far away"
+      }
+    },
+    {
+      "start": 59.045,
+      "end": 62.526,
+      "text": "Il y avait quelque chose de cassé",
+      "words": [
+        {
+          "word": "Il",
+          "start": 59.045,
+          "end": 59.125
+        },
+        {
+          "word": "y",
+          "start": 59.185,
+          "end": 59.305
+        },
+        {
+          "word": "avait",
+          "start": 59.385,
+          "end": 59.765
+        },
+        {
+          "word": "quelque",
+          "start": 59.806,
+          "end": 60.866
+        },
+        {
+          "word": "chose",
+          "start": 60.886,
+          "end": 62.006
+        },
+        {
+          "word": "de",
+          "start": 62.066,
+          "end": 62.286
+        },
+        {
+          "word": "cassé",
+          "start": 62.326,
+          "end": 62.526
+        }
+      ],
+      "translations": {
+        "es": "Había algo roto",
+        "en": "Something was broken"
+      }
+    },
+    {
+      "start": 62.566,
+      "end": 69.149,
+      "text": "Dans ta façon de m'embrasser",
+      "words": [
+        {
+          "word": "Dans",
+          "start": 62.566,
+          "end": 64.287
+        },
+        {
+          "word": "ta",
+          "start": 64.407,
+          "end": 64.747
+        },
+        {
+          "word": "façon",
+          "start": 64.827,
+          "end": 65.647
+        },
+        {
+          "word": "de",
+          "start": 65.687,
+          "end": 66.548
+        },
+        {
+          "word": "m'embrasser",
+          "start": 66.608,
+          "end": 69.149
+        }
+      ],
+      "translations": {
+        "es": "En tu manera de besarme",
+        "en": "In the way you kissed me"
+      }
+    },
+    {
+      "start": 69.189,
+      "end": 73.41,
+      "text": "Comme un adieu mal prononcé",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 69.189,
+          "end": 69.389
+        },
+        {
+          "word": "un",
+          "start": 69.469,
+          "end": 69.589
+        },
+        {
+          "word": "adieu",
+          "start": 69.649,
+          "end": 70.369
+        },
+        {
+          "word": "mal",
+          "start": 70.409,
+          "end": 71.109
+        },
+        {
+          "word": "prononcé",
+          "start": 71.149,
+          "end": 73.41
+        }
+      ],
+      "translations": {
+        "es": "Como un adiós mal pronunciado",
+        "en": "Like a poorly spoken goodbye"
+      }
+    },
+    {
+      "start": 73.43,
+      "end": 78.252,
+      "text": "Qu'on n'ose pas avouer",
+      "words": [
+        {
+          "word": "Qu'on",
+          "start": 73.43,
+          "end": 73.77
+        },
+        {
+          "word": "n'ose",
+          "start": 73.79,
+          "end": 74.29
+        },
+        {
+          "word": "pas",
+          "start": 74.35,
+          "end": 74.81
+        },
+        {
+          "word": "avouer",
+          "start": 74.89,
+          "end": 78.252
+        }
+      ],
+      "translations": {
+        "es": "Que nadie se atreve a confesar",
+        "en": "That one dares not admit"
+      }
+    },
+    {
+      "start": 78.292,
+      "end": 83.133,
+      "text": "Tu es parti sans te retourner",
+      "words": [
+        {
+          "word": "Tu",
+          "start": 78.292,
+          "end": 78.612
+        },
+        {
+          "word": "es",
+          "start": 78.712,
+          "end": 78.912
+        },
+        {
+          "word": "parti",
+          "start": 78.972,
+          "end": 79.832
+        },
+        {
+          "word": "sans",
+          "start": 79.872,
+          "end": 80.052
+        },
+        {
+          "word": "te",
+          "start": 80.072,
+          "end": 80.212
+        },
+        {
+          "word": "retourner",
+          "start": 80.292,
+          "end": 83.133
+        }
+      ],
+      "translations": {
+        "es": "Te fuiste sin mirar atrás",
+        "en": "You left without looking back"
+      }
+    },
+    {
+      "start": 83.193,
+      "end": 86.534,
+      "text": "Comme si je n'avais jamais compté",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 83.193,
+          "end": 83.693
+        },
+        {
+          "word": "si",
+          "start": 83.733,
+          "end": 83.893
+        },
+        {
+          "word": "je",
+          "start": 83.913,
+          "end": 84.073
+        },
+        {
+          "word": "n'avais",
+          "start": 84.133,
+          "end": 84.954
+        },
+        {
+          "word": "jamais",
+          "start": 84.994,
+          "end": 86.134
+        },
+        {
+          "word": "compté",
+          "start": 86.174,
+          "end": 86.534
+        }
+      ],
+      "translations": {
+        "es": "Como si nunca hubiera importado",
+        "en": "As if I had never mattered"
+      }
+    },
+    {
+      "start": 87.267,
+      "end": 93.169,
+      "text": "Comme si nos nuits, nos serments",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 87.267,
+          "end": 87.527
+        },
+        {
+          "word": "si",
+          "start": 87.647,
+          "end": 87.707
+        },
+        {
+          "word": "nos",
+          "start": 87.727,
+          "end": 87.987
+        },
+        {
+          "word": "nuits,",
+          "start": 88.007,
+          "end": 88.728
+        },
+        {
+          "word": "nos",
+          "start": 88.768,
+          "end": 88.908
+        },
+        {
+          "word": "serments",
+          "start": 89.548,
+          "end": 93.169
+        }
+      ],
+      "translations": {
+        "es": "Como si nuestras noches, nuestras promesas",
+        "en": "As if our nights, our promises"
+      }
+    },
+    {
+      "start": 93.229,
+      "end": 97.651,
+      "text": "N'étaient que du vent",
+      "words": [
+        {
+          "word": "N'étaient",
+          "start": 93.229,
+          "end": 94.049
+        },
+        {
+          "word": "que",
+          "start": 94.09,
+          "end": 94.53
+        },
+        {
+          "word": "du",
+          "start": 94.55,
+          "end": 95.01
+        },
+        {
+          "word": "vent",
+          "start": 95.05,
+          "end": 97.651
+        }
+      ],
+      "translations": {
+        "es": "No fueran más que viento",
+        "en": "Were nothing but empty words"
+      }
+    },
+    {
+      "start": 97.751,
+      "end": 102.573,
+      "text": "Et moi je reste figée",
+      "words": [
+        {
+          "word": "Et",
+          "start": 97.751,
+          "end": 97.891
+        },
+        {
+          "word": "moi",
+          "start": 97.951,
+          "end": 98.271
+        },
+        {
+          "word": "je",
+          "start": 98.311,
+          "end": 98.431
+        },
+        {
+          "word": "reste",
+          "start": 98.471,
+          "end": 99.532
+        },
+        {
+          "word": "figée",
+          "start": 99.632,
+          "end": 102.573
+        }
+      ],
+      "translations": {
+        "es": "Y yo me quedo paralizada",
+        "en": "And I remain frozen"
+      }
+    },
+    {
+      "start": 102.613,
+      "end": 106.514,
+      "text": "Dans un amour condamné",
+      "words": [
+        {
+          "word": "Dans",
+          "start": 102.613,
+          "end": 102.853
+        },
+        {
+          "word": "un",
+          "start": 102.953,
+          "end": 103.093
+        },
+        {
+          "word": "amour",
+          "start": 103.173,
+          "end": 104.073
+        },
+        {
+          "word": "condamné",
+          "start": 104.113,
+          "end": 106.514
+        }
+      ],
+      "translations": {
+        "es": "En un amor condenado",
+        "en": "In a doomed love"
+      }
+    },
+    {
+      "start": 107.474,
+      "end": 111.356,
+      "text": "À t'aimer sans retour",
+      "words": [
+        {
+          "word": "À",
+          "start": 107.474,
+          "end": 107.695
+        },
+        {
+          "word": "t'aimer",
+          "start": 107.715,
+          "end": 108.635
+        },
+        {
+          "word": "sans",
+          "start": 108.675,
+          "end": 109.215
+        },
+        {
+          "word": "retour",
+          "start": 109.255,
+          "end": 111.356
+        }
+      ],
+      "translations": {
+        "es": "A amarte sin ser correspondida",
+        "en": "Loving you with no love in return"
+      }
+    },
+    {
+      "start": 112.336,
+      "end": 115.697,
+      "text": "À mourir chaque jour",
+      "words": [
+        {
+          "word": "À",
+          "start": 112.336,
+          "end": 112.536
+        },
+        {
+          "word": "mourir",
+          "start": 112.576,
+          "end": 114.057
+        },
+        {
+          "word": "chaque",
+          "start": 114.137,
+          "end": 115.577
+        },
+        {
+          "word": "jour",
+          "start": 115.617,
+          "end": 115.697
+        }
+      ],
+      "translations": {
+        "es": "A morir cada día",
+        "en": "Dying a little every day"
+      }
+    },
+    {
+      "start": 116.427,
+      "end": 122.15,
+      "text": "Les murs se souviennent de toi",
+      "words": [
+        {
+          "word": "Les",
+          "start": 116.427,
+          "end": 116.547
+        },
+        {
+          "word": "murs",
+          "start": 116.567,
+          "end": 116.707
+        },
+        {
+          "word": "se",
+          "start": 116.727,
+          "end": 116.787
+        },
+        {
+          "word": "souviennent",
+          "start": 116.907,
+          "end": 119.109
+        },
+        {
+          "word": "de",
+          "start": 119.289,
+          "end": 119.429
+        },
+        {
+          "word": "toi",
+          "start": 119.449,
+          "end": 122.15
+        }
+      ],
+      "translations": {
+        "es": "Las paredes te recuerdan",
+        "en": "The walls remember you"
+      }
+    },
+    {
+      "start": 122.19,
+      "end": 126.773,
+      "text": "De ton rire au creux de moi",
+      "words": [
+        {
+          "word": "De",
+          "start": 122.19,
+          "end": 122.23
+        },
+        {
+          "word": "ton",
+          "start": 122.25,
+          "end": 122.49
+        },
+        {
+          "word": "rire",
+          "start": 122.53,
+          "end": 122.631
+        },
+        {
+          "word": "au",
+          "start": 122.711,
+          "end": 122.811
+        },
+        {
+          "word": "creux",
+          "start": 122.851,
+          "end": 123.031
+        },
+        {
+          "word": "de",
+          "start": 123.731,
+          "end": 123.911
+        },
+        {
+          "word": "moi",
+          "start": 123.991,
+          "end": 126.773
+        }
+      ],
+      "translations": {
+        "es": "Tu risa en lo más profundo de mí",
+        "en": "Your laughter deep inside me"
+      }
+    },
+    {
+      "start": 126.813,
+      "end": 131.856,
+      "text": "Mais tout ça ne vaut maintenant",
+      "words": [
+        {
+          "word": "Mais",
+          "start": 126.813,
+          "end": 127.013
+        },
+        {
+          "word": "tout",
+          "start": 127.053,
+          "end": 127.233
+        },
+        {
+          "word": "ça",
+          "start": 127.353,
+          "end": 127.533
+        },
+        {
+          "word": "ne",
+          "start": 127.553,
+          "end": 131.355
+        },
+        {
+          "word": "vaut",
+          "start": 131.375,
+          "end": 131.496
+        },
+        {
+          "word": "maintenant",
+          "start": 131.536,
+          "end": 131.856
+        }
+      ],
+      "translations": {
+        "es": "Pero todo eso ya no vale nada",
+        "en": "But none of that means anything anymore"
+      }
+    },
+    {
+      "start": 131.976,
+      "end": 136.458,
+      "text": "Même mon cœur est absent",
+      "words": [
+        {
+          "word": "Même",
+          "start": 131.976,
+          "end": 132.196
+        },
+        {
+          "word": "mon",
+          "start": 132.236,
+          "end": 132.476
+        },
+        {
+          "word": "cœur",
+          "start": 132.536,
+          "end": 132.956
+        },
+        {
+          "word": "est",
+          "start": 133.036,
+          "end": 133.357
+        },
+        {
+          "word": "absent",
+          "start": 133.437,
+          "end": 136.458
+        }
+      ],
+      "translations": {
+        "es": "Hasta mi corazón está ausente",
+        "en": "Even my heart is absent"
+      }
+    },
+    {
+      "start": 136.498,
+      "end": 138.54,
+      "text": "Je marche seule dans nos rues",
+      "words": [
+        {
+          "word": "Je",
+          "start": 136.498,
+          "end": 136.758
+        },
+        {
+          "word": "marche",
+          "start": 136.799,
+          "end": 137.379
+        },
+        {
+          "word": "seule",
+          "start": 137.439,
+          "end": 137.979
+        },
+        {
+          "word": "dans",
+          "start": 138.019,
+          "end": 138.239
+        },
+        {
+          "word": "nos",
+          "start": 138.299,
+          "end": 138.359
+        },
+        {
+          "word": "rues",
+          "start": 138.419,
+          "end": 138.54
+        }
+      ],
+      "translations": {
+        "es": "Camino sola por nuestras calles",
+        "en": "I walk alone through our streets"
+      }
+    },
+    {
+      "start": 140.461,
+      "end": 145.363,
+      "text": "Où ton ombre s'est perdue",
+      "words": [
+        {
+          "word": "Où",
+          "start": 140.461,
+          "end": 140.561
+        },
+        {
+          "word": "ton",
+          "start": 140.581,
+          "end": 140.981
+        },
+        {
+          "word": "ombre",
+          "start": 141.041,
+          "end": 144.563
+        },
+        {
+          "word": "s'est",
+          "start": 144.663,
+          "end": 144.983
+        },
+        {
+          "word": "perdue",
+          "start": 145.023,
+          "end": 145.363
+        }
+      ],
+      "translations": {
+        "es": "Donde tu sombra se perdió",
+        "en": "Where your shadow disappeared"
+      }
+    },
+    {
+      "start": 145.637,
+      "end": 150.378,
+      "text": "Chaque pas me parle de toi",
+      "words": [
+        {
+          "word": "Chaque",
+          "start": 145.637,
+          "end": 145.957
+        },
+        {
+          "word": "pas",
+          "start": 146.597,
+          "end": 146.857
+        },
+        {
+          "word": "me",
+          "start": 146.877,
+          "end": 147.177
+        },
+        {
+          "word": "parle",
+          "start": 147.217,
+          "end": 147.857
+        },
+        {
+          "word": "de",
+          "start": 147.897,
+          "end": 148.117
+        },
+        {
+          "word": "toi",
+          "start": 148.157,
+          "end": 150.378
+        }
+      ],
+      "translations": {
+        "es": "Cada paso me habla de ti",
+        "en": "Every step reminds me of you"
+      }
+    },
+    {
+      "start": 150.398,
+      "end": 155.859,
+      "text": "Mais toi, tu n'es plus là",
+      "words": [
+        {
+          "word": "Mais",
+          "start": 150.398,
+          "end": 150.678
+        },
+        {
+          "word": "toi,",
+          "start": 150.698,
+          "end": 151.918
+        },
+        {
+          "word": "tu",
+          "start": 151.938,
+          "end": 152.258
+        },
+        {
+          "word": "n'es",
+          "start": 152.318,
+          "end": 152.578
+        },
+        {
+          "word": "plus",
+          "start": 152.718,
+          "end": 153.118
+        },
+        {
+          "word": "là",
+          "start": 153.158,
+          "end": 155.859
+        }
+      ],
+      "translations": {
+        "es": "Pero tú ya no estás aquí",
+        "en": "But you are no longer here"
+      }
+    },
+    {
+      "start": 155.959,
+      "end": 160.74,
+      "text": "Et je répète ton prénom",
+      "words": [
+        {
+          "word": "Et",
+          "start": 155.959,
+          "end": 156.119
+        },
+        {
+          "word": "je",
+          "start": 156.159,
+          "end": 156.419
+        },
+        {
+          "word": "répète",
+          "start": 156.459,
+          "end": 157.799
+        },
+        {
+          "word": "ton",
+          "start": 157.859,
+          "end": 158.84
+        },
+        {
+          "word": "prénom",
+          "start": 158.88,
+          "end": 160.74
+        }
+      ],
+      "translations": {
+        "es": "Y repito tu nombre",
+        "en": "And I repeat your name"
+      }
+    },
+    {
+      "start": 160.8,
+      "end": 165.561,
+      "text": "Comme une dernière illusion",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 160.8,
+          "end": 161.0
+        },
+        {
+          "word": "une",
+          "start": 161.12,
+          "end": 161.46
+        },
+        {
+          "word": "dernière",
+          "start": 161.5,
+          "end": 163.561
+        },
+        {
+          "word": "illusion",
+          "start": 163.581,
+          "end": 165.561
+        }
+      ],
+      "translations": {
+        "es": "Como una última ilusión",
+        "en": "Like one last illusion"
+      }
+    },
+    {
+      "start": 165.601,
+      "end": 168.181,
+      "text": "Mais il se brise en écho",
+      "words": [
+        {
+          "word": "Mais",
+          "start": 165.601,
+          "end": 165.861
+        },
+        {
+          "word": "il",
+          "start": 165.921,
+          "end": 166.141
+        },
+        {
+          "word": "se",
+          "start": 166.201,
+          "end": 166.361
+        },
+        {
+          "word": "brise",
+          "start": 166.401,
+          "end": 166.881
+        },
+        {
+          "word": "en",
+          "start": 166.961,
+          "end": 167.301
+        },
+        {
+          "word": "écho",
+          "start": 167.381,
+          "end": 168.181
+        }
+      ],
+      "translations": {
+        "es": "Pero se rompe en un eco",
+        "en": "But it shatters into an echo"
+      }
+    },
+    {
+      "start": 168.221,
+      "end": 172.722,
+      "text": "Dans le vide trop grand, trop froid",
+      "words": [
+        {
+          "word": "Dans",
+          "start": 168.221,
+          "end": 168.562
+        },
+        {
+          "word": "le",
+          "start": 168.582,
+          "end": 168.822
+        },
+        {
+          "word": "vide",
+          "start": 168.882,
+          "end": 169.642
+        },
+        {
+          "word": "trop",
+          "start": 169.702,
+          "end": 169.962
+        },
+        {
+          "word": "grand,",
+          "start": 170.002,
+          "end": 171.982
+        },
+        {
+          "word": "trop",
+          "start": 172.022,
+          "end": 172.222
+        },
+        {
+          "word": "froid",
+          "start": 172.502,
+          "end": 172.722
+        }
+      ],
+      "translations": {
+        "es": "En un vacío demasiado grande, demasiado frío",
+        "en": "In an emptiness too vast, too cold"
+      }
+    },
+    {
+      "start": 175.302,
+      "end": 180.104,
+      "text": "Tu es parti sans te retourner",
+      "words": [
+        {
+          "word": "Tu",
+          "start": 175.302,
+          "end": 175.582
+        },
+        {
+          "word": "es",
+          "start": 175.662,
+          "end": 175.863
+        },
+        {
+          "word": "parti",
+          "start": 175.903,
+          "end": 176.803
+        },
+        {
+          "word": "sans",
+          "start": 176.843,
+          "end": 177.063
+        },
+        {
+          "word": "te",
+          "start": 177.123,
+          "end": 177.363
+        },
+        {
+          "word": "retourner",
+          "start": 177.383,
+          "end": 180.104
+        }
+      ],
+      "translations": {
+        "es": "Te fuiste sin mirar atrás",
+        "en": "You left without looking back"
+      }
+    },
+    {
+      "start": 180.164,
+      "end": 184.945,
+      "text": "Comme si je n'avais jamais compté",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 180.164,
+          "end": 180.684
+        },
+        {
+          "word": "si",
+          "start": 180.704,
+          "end": 180.864
+        },
+        {
+          "word": "je",
+          "start": 180.904,
+          "end": 181.024
+        },
+        {
+          "word": "n'avais",
+          "start": 181.044,
+          "end": 181.904
+        },
+        {
+          "word": "jamais",
+          "start": 181.964,
+          "end": 183.144
+        },
+        {
+          "word": "compté",
+          "start": 183.184,
+          "end": 184.945
+        }
+      ],
+      "translations": {
+        "es": "Como si nunca hubiera importado",
+        "en": "As if I had never mattered"
+      }
+    },
+    {
+      "start": 185.005,
+      "end": 190.126,
+      "text": "Comme si nos nuits, nos serments",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 185.005,
+          "end": 185.505
+        },
+        {
+          "word": "si",
+          "start": 185.545,
+          "end": 185.685
+        },
+        {
+          "word": "nos",
+          "start": 185.705,
+          "end": 185.865
+        },
+        {
+          "word": "nuits,",
+          "start": 185.905,
+          "end": 186.045
+        },
+        {
+          "word": "nos",
+          "start": 186.205,
+          "end": 186.705
+        },
+        {
+          "word": "serments",
+          "start": 186.885,
+          "end": 190.126
+        }
+      ],
+      "translations": {
+        "es": "Como si nuestras noches, nuestras promesas",
+        "en": "As if our nights, our promises"
+      }
+    },
+    {
+      "start": 190.226,
+      "end": 194.627,
+      "text": "N'étaient que du vent",
+      "words": [
+        {
+          "word": "N'étaient",
+          "start": 190.226,
+          "end": 191.026
+        },
+        {
+          "word": "que",
+          "start": 191.066,
+          "end": 191.506
+        },
+        {
+          "word": "du",
+          "start": 191.546,
+          "end": 191.946
+        },
+        {
+          "word": "vent",
+          "start": 191.986,
+          "end": 194.627
+        }
+      ],
+      "translations": {
+        "es": "No fueran más que viento",
+        "en": "Were nothing but empty words"
+      }
+    },
+    {
+      "start": 194.707,
+      "end": 199.548,
+      "text": "Et moi je reste figée",
+      "words": [
+        {
+          "word": "Et",
+          "start": 194.707,
+          "end": 194.867
+        },
+        {
+          "word": "moi",
+          "start": 194.907,
+          "end": 195.247
+        },
+        {
+          "word": "je",
+          "start": 195.287,
+          "end": 195.407
+        },
+        {
+          "word": "reste",
+          "start": 195.447,
+          "end": 196.848
+        },
+        {
+          "word": "figée",
+          "start": 196.868,
+          "end": 199.548
+        }
+      ],
+      "translations": {
+        "es": "Y yo me quedo paralizada",
+        "en": "And I remain frozen"
+      }
+    },
+    {
+      "start": 199.588,
+      "end": 201.389,
+      "text": "Dans un amour condamné",
+      "words": [
+        {
+          "word": "Dans",
+          "start": 199.588,
+          "end": 199.808
+        },
+        {
+          "word": "un",
+          "start": 199.908,
+          "end": 200.068
+        },
+        {
+          "word": "amour",
+          "start": 200.148,
+          "end": 200.908
+        },
+        {
+          "word": "condamné",
+          "start": 201.049,
+          "end": 201.389
+        }
+      ],
+      "translations": {
+        "es": "En un amor condenado",
+        "en": "In a doomed love"
+      }
+    },
+    {
+      "start": 203.75,
+      "end": 209.194,
+      "text": "À t'aimer sans retour",
+      "words": [
+        {
+          "word": "À",
+          "start": 203.75,
+          "end": 203.77
+        },
+        {
+          "word": "t'aimer",
+          "start": 203.79,
+          "end": 204.11
+        },
+        {
+          "word": "sans",
+          "start": 204.631,
+          "end": 205.291
+        },
+        {
+          "word": "retour",
+          "start": 206.232,
+          "end": 209.194
+        }
+      ],
+      "translations": {
+        "es": "A amarte sin ser correspondida",
+        "en": "Loving you with no love in return"
+      }
+    },
+    {
+      "start": 209.314,
+      "end": 214.057,
+      "text": "À mourir chaque jour",
+      "words": [
+        {
+          "word": "À",
+          "start": 209.314,
+          "end": 209.494
+        },
+        {
+          "word": "mourir",
+          "start": 209.534,
+          "end": 210.114
+        },
+        {
+          "word": "chaque",
+          "start": 210.515,
+          "end": 211.335
+        },
+        {
+          "word": "jour",
+          "start": 211.375,
+          "end": 214.057
+        }
+      ],
+      "translations": {
+        "es": "A morir cada día",
+        "en": "Dying a little every day"
+      }
+    },
+    {
+      "start": 214.077,
+      "end": 218.9,
+      "text": "Dis-moi, est-ce que tu respires encore",
+      "words": [
+        {
+          "word": "Dis-moi,",
+          "start": 214.077,
+          "end": 214.617
+        },
+        {
+          "word": "est-ce",
+          "start": 214.698,
+          "end": 214.938
+        },
+        {
+          "word": "que",
+          "start": 214.978,
+          "end": 215.238
+        },
+        {
+          "word": "tu",
+          "start": 215.278,
+          "end": 215.558
+        },
+        {
+          "word": "respires",
+          "start": 215.598,
+          "end": 216.979
+        },
+        {
+          "word": "encore",
+          "start": 217.179,
+          "end": 218.9
+        }
+      ],
+      "translations": {
+        "es": "Dime, ¿todavía respiras",
+        "en": "Tell me, do you still breathe"
+      }
+    },
+    {
+      "start": 218.94,
+      "end": 222.343,
+      "text": "Quand tu penses à mon corps ?",
+      "words": [
+        {
+          "word": "Quand",
+          "start": 218.94,
+          "end": 219.421
+        },
+        {
+          "word": "tu",
+          "start": 219.461,
+          "end": 219.641
+        },
+        {
+          "word": "penses",
+          "start": 219.681,
+          "end": 220.442
+        },
+        {
+          "word": "à",
+          "start": 220.522,
+          "end": 220.662
+        },
+        {
+          "word": "mon",
+          "start": 220.702,
+          "end": 221.022
+        },
+        {
+          "word": "corps",
+          "start": 221.062,
+          "end": 222.343
+        }
+      ],
+      "translations": {
+        "es": "Cuando piensas en mi cuerpo?",
+        "en": "When you think of my body?"
+      }
+    },
+    {
+      "start": 223.801,
+      "end": 227.367,
+      "text": "Ou suis-je déjà effacée",
+      "words": [
+        {
+          "word": "Ou",
+          "start": 223.801,
+          "end": 223.961
+        },
+        {
+          "word": "suis-je",
+          "start": 224.022,
+          "end": 224.502
+        },
+        {
+          "word": "déjà",
+          "start": 224.522,
+          "end": 225.143
+        },
+        {
+          "word": "effacée",
+          "start": 225.264,
+          "end": 227.367
+        }
+      ],
+      "translations": {
+        "es": "¿O ya me has borrado",
+        "en": "Or have I already been erased"
+      }
+    },
+    {
+      "start": 227.427,
+      "end": 230.873,
+      "text": "Comme une page qu'on a brûlée ?",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 227.427,
+          "end": 227.728
+        },
+        {
+          "word": "une",
+          "start": 227.828,
+          "end": 228.128
+        },
+        {
+          "word": "page",
+          "start": 228.188,
+          "end": 229.41
+        },
+        {
+          "word": "qu'on",
+          "start": 229.551,
+          "end": 229.811
+        },
+        {
+          "word": "a",
+          "start": 229.911,
+          "end": 230.212
+        },
+        {
+          "word": "brûlée",
+          "start": 230.232,
+          "end": 230.873
+        }
+      ],
+      "translations": {
+        "es": "Como una página que se ha quemado?",
+        "en": "Like a page that has been burned?"
+      }
+    },
+    {
+      "start": 233.537,
+      "end": 236.761,
+      "text": "Tu es parti sans te retourner",
+      "words": [
+        {
+          "word": "Tu",
+          "start": 233.537,
+          "end": 233.797
+        },
+        {
+          "word": "es",
+          "start": 233.898,
+          "end": 234.038
+        },
+        {
+          "word": "parti",
+          "start": 234.058,
+          "end": 234.558
+        },
+        {
+          "word": "sans",
+          "start": 234.999,
+          "end": 235.239
+        },
+        {
+          "word": "te",
+          "start": 235.279,
+          "end": 235.6
+        },
+        {
+          "word": "retourner",
+          "start": 235.62,
+          "end": 236.761
+        }
+      ],
+      "translations": {
+        "es": "Te fuiste sin mirar atrás",
+        "en": "You left without looking back"
+      }
+    },
+    {
+      "start": 236.801,
+      "end": 243.11,
+      "text": "Mais moi je n'ai pas su t'oublier",
+      "words": [
+        {
+          "word": "Mais",
+          "start": 236.801,
+          "end": 236.942
+        },
+        {
+          "word": "moi",
+          "start": 238.584,
+          "end": 238.864
+        },
+        {
+          "word": "je",
+          "start": 238.884,
+          "end": 239.004
+        },
+        {
+          "word": "n'ai",
+          "start": 239.044,
+          "end": 239.405
+        },
+        {
+          "word": "pas",
+          "start": 239.465,
+          "end": 239.765
+        },
+        {
+          "word": "su",
+          "start": 239.825,
+          "end": 240.726
+        },
+        {
+          "word": "t'oublier",
+          "start": 240.767,
+          "end": 243.11
+        }
+      ],
+      "translations": {
+        "es": "Pero yo no he sabido olvidarte",
+        "en": "But I never learned to forget you"
+      }
+    },
+    {
+      "start": 243.17,
+      "end": 248.316,
+      "text": "Je vis avec ton absence",
+      "words": [
+        {
+          "word": "Je",
+          "start": 243.17,
+          "end": 243.41
+        },
+        {
+          "word": "vis",
+          "start": 243.45,
+          "end": 243.77
+        },
+        {
+          "word": "avec",
+          "start": 243.851,
+          "end": 244.431
+        },
+        {
+          "word": "ton",
+          "start": 244.451,
+          "end": 244.852
+        },
+        {
+          "word": "absence",
+          "start": 244.952,
+          "end": 248.316
+        }
+      ],
+      "translations": {
+        "es": "Vivo con tu ausencia",
+        "en": "I live with your absence"
+      }
+    },
+    {
+      "start": 248.397,
+      "end": 250.319,
+      "text": "Comme une sentence",
+      "words": [
+        {
+          "word": "Comme",
+          "start": 248.397,
+          "end": 249.137
+        },
+        {
+          "word": "une",
+          "start": 249.198,
+          "end": 249.498
+        },
+        {
+          "word": "sentence",
+          "start": 249.558,
+          "end": 250.319
+        }
+      ],
+      "translations": {
+        "es": "Como una condena",
+        "en": "Like a sentence I must serve"
+      }
+    },
+    {
+      "start": 252.601,
+      "end": 254.882,
+      "text": "Et même si tout est fini",
+      "words": [
+        {
+          "word": "Et",
+          "start": 252.601,
+          "end": 252.821
+        },
+        {
+          "word": "même",
+          "start": 252.881,
+          "end": 253.422
+        },
+        {
+          "word": "si",
+          "start": 253.462,
+          "end": 253.622
+        },
+        {
+          "word": "tout",
+          "start": 253.642,
+          "end": 254.202
+        },
+        {
+          "word": "est",
+          "start": 254.322,
+          "end": 254.562
+        },
+        {
+          "word": "fini",
+          "start": 254.622,
+          "end": 254.882
+        }
+      ],
+      "translations": {
+        "es": "Y aunque todo haya terminado",
+        "en": "And even though it's all over"
+      }
+    },
+    {
+      "start": 255.002,
+      "end": 262.545,
+      "text": "Tu restes mon infini",
+      "words": [
+        {
+          "word": "Tu",
+          "start": 255.002,
+          "end": 257.663
+        },
+        {
+          "word": "restes",
+          "start": 257.703,
+          "end": 258.183
+        },
+        {
+          "word": "mon",
+          "start": 258.363,
+          "end": 258.963
+        },
+        {
+          "word": "infini",
+          "start": 259.063,
+          "end": 262.545
+        }
+      ],
+      "translations": {
+        "es": "Sigues siendo mi infinito",
+        "en": "You remain my infinity"
+      }
+    },
+    {
+      "start": 262.585,
+      "end": 267.466,
+      "text": "Ma blessure, mon détour",
+      "words": [
+        {
+          "word": "Ma",
+          "start": 262.585,
+          "end": 262.865
+        },
+        {
+          "word": "blessure,",
+          "start": 262.885,
+          "end": 263.885
+        },
+        {
+          "word": "mon",
+          "start": 263.905,
+          "end": 264.045
+        },
+        {
+          "word": "détour",
+          "start": 264.305,
+          "end": 267.466
+        }
+      ],
+      "translations": {
+        "es": "Mi herida, mi desvío",
+        "en": "My wound, my detour"
+      }
+    },
+    {
+      "start": 267.506,
+      "end": 269.467,
+      "text": "Mon éternel amour",
+      "words": [
+        {
+          "word": "Mon",
+          "start": 267.506,
+          "end": 267.706
+        },
+        {
+          "word": "éternel",
+          "start": 267.806,
+          "end": 268.347
+        },
+        {
+          "word": "amour",
+          "start": 268.427,
+          "end": 269.467
+        }
+      ],
+      "translations": {
+        "es": "Mi eterno amor",
+        "en": "My eternal love"
+      }
+    }
+  ]
+}
