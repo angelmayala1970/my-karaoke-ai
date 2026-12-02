@@ -1,110 +1,96 @@
-          "word": "tout",
-          "start": 253.642,
-          "end": 254.202
+{
+  "artist": "Velorith",
+  "title": "Je t'ai perdu dans la nuit",
+  "language": "fr",
+  "segments": [
+    {
+      "start": 20.149,
+      "end": 24.973,
+      "text": "Je t'ai perdu dans la nuit",
+      "words": [
+        {
+          "word": "Je",
+          "start": 20.149,
+          "end": 20.309
         },
         {
-          "word": "est",
-          "start": 254.322,
-          "end": 254.562
+          "word": "t'ai",
+          "start": 20.349,
+          "end": 20.589
         },
         {
-          "word": "fini",
-          "start": 254.622,
-          "end": 254.882
+          "word": "perdu",
+          "start": 20.649,
+          "end": 21.59
+        },
+        {
+          "word": "dans",
+          "start": 21.63,
+          "end": 21.81
+        },
+        {
+          "word": "la",
+          "start": 21.85,
+          "end": 21.97
+        },
+        {
+          "word": "nuit",
+          "start": 21.99,
+          "end": 24.973
         }
       ],
       "translations": {
-        "es": "Y aunque todo haya terminado",
-        "en": "And even though it's all over"
+        "es": "Te perdí en la noche",
+        "en": "I lost you in the night"
       }
     },
     {
-      "start": 255.002,
-      "end": 262.545,
-      "text": "Tu restes mon infini",
+      "start": 25.053,
+      "end": 29.857,
+      "text": "Entre deux silences sans bruit",
       "words": [
         {
-          "word": "Tu",
-          "start": 255.002,
-          "end": 257.663
+          "word": "Entre",
+          "start": 25.053,
+          "end": 25.473
         },
         {
-          "word": "restes",
-          "start": 257.703,
-          "end": 258.183
+          "word": "deux",
+          "start": 25.493,
+          "end": 25.734
         },
         {
-          "word": "mon",
-          "start": 258.363,
-          "end": 258.963
+          "word": "silences",
+          "start": 25.814,
+          "end": 26.835
         },
         {
-          "word": "infini",
-          "start": 259.063,
-          "end": 262.545
+          "word": "sans",
+          "start": 26.875,
+          "end": 27.135
+        },
+        {
+          "word": "bruit",
+          "start": 27.175,
+          "end": 29.857
         }
       ],
       "translations": {
-        "es": "Sigues siendo mi infinito",
-        "en": "You remain my infinity"
+        "es": "Entre dos silencios, sin un ruido",
+        "en": "Between two silences, without a sound"
       }
     },
     {
-      "start": 262.585,
-      "end": 267.466,
-      "text": "Ma blessure, mon détour",
+      "start": 29.897,
+      "end": 31.879,
+      "text": "Ton regard fuyait le mien",
       "words": [
         {
-          "word": "Ma",
-          "start": 262.585,
-          "end": 262.865
+          "word": "Ton",
+          "start": 29.897,
+          "end": 30.118
         },
         {
-          "word": "blessure,",
-          "start": 262.885,
-          "end": 263.885
-        },
-        {
-          "word": "mon",
-          "start": 263.905,
-          "end": 264.045
-        },
-        {
-          "word": "détour",
-          "start": 264.305,
-          "end": 267.466
-        }
-      ],
-      "translations": {
-        "es": "Mi herida, mi desvío",
-        "en": "My wound, my detour"
-      }
-    },
-    {
-      "start": 267.506,
-      "end": 269.467,
-      "text": "Mon éternel amour",
-      "words": [
-        {
-          "word": "Mon",
-          "start": 267.506,
-          "end": 267.706
-        },
-        {
-          "word": "éternel",
-          "start": 267.806,
-          "end": 268.347
-        },
-        {
-          "word": "amour",
-          "start": 268.427,
-          "end": 269.467
-        }
-      ],
-      "translations": {
-        "es": "Mi eterno amor",
-        "en": "My eternal love"
-      }
-    }
-  ]
-}
+          "word": "regard",
+          "start": 30.158,
+          "end": 31.038
