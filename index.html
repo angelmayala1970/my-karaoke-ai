@@ -129,11 +129,131 @@ function frame(){if(!audio.paused)update();requestAnimationFrame(frame);}request
 // Song catalog: song 1 keeps the existing root files; song 2 uses the ZIP paths.
 // Later songs are listed but require their audio/lyrics files before playback.
 const albums=[
- {artist:'Velorith',name:'Les Ruines du Silence',icon:'🌙',songs:[
-  ['1-01',"Je t'ai perdu dans la nuit"],['1-02','Le goût du vide'],['1-03','Brisée en deux'],['1-04','Ton dernier mensonge'],['1-05','Les cendres de nous']]},
- {artist:"Velorith",name:"Les Secrets de l'Été",icon:'🌿',songs:[
-  ['2-01','La Route des Oliviers'],['2-02','La Maison aux Volets Bleus'],['2-03','Le Parfum de Lavande'],['2-04','Un Été à Saint-Rémy'],['2-06',"L'Homme de la Librairie"]]},
- {artist:'Patricia Kaas',name:'Patricia Kaas (Live)',icon:'🎙️',songs:[['3-01',"J'attends de nous (Live)"]]}
+  {
+    "artist": "Velorith",
+    "name": "Les Ruines du Silence",
+    "icon": "🌙",
+    "songs": [
+      [
+        "1-01",
+        "Je t'ai perdu dans la nuit"
+      ],
+      [
+        "1-02",
+        "Le goût du vide"
+      ],
+      [
+        "1-03",
+        "Brisée en deux"
+      ],
+      [
+        "1-04",
+        "Ton dernier mensonge"
+      ],
+      [
+        "1-05",
+        "Les cendres de nous"
+      ],
+      [
+        "1-06",
+        "Je n'étais qu'une pause"
+      ],
+      [
+        "1-07",
+        "Silence radio"
+      ],
+      [
+        "1-08",
+        "J'ai crié ton nom"
+      ],
+      [
+        "1-09",
+        "Tu ne reviendras pas"
+      ],
+      [
+        "1-10",
+        "Enterre-moi dans tes souvenirs"
+      ]
+    ]
+  },
+  {
+    "artist": "Velorith",
+    "name": "Les Secrets de l'Été",
+    "icon": "🌿",
+    "songs": [
+      [
+        "2-01",
+        "La Route des Oliviers"
+      ],
+      [
+        "2-02",
+        "La Maison aux Volets Bleus"
+      ],
+      [
+        "2-03",
+        "Le Parfum de Lavande"
+      ],
+      [
+        "2-04",
+        "Un Été à Saint-Rémy"
+      ],
+      [
+        "2-05",
+        "Le Marché du Dimanche"
+      ],
+      [
+        "2-06",
+        "L'Homme de la Librairie"
+      ],
+      [
+        "2-07",
+        "Les Heures au Soleil"
+      ],
+      [
+        "2-08",
+        "Une Lettre de Grand-mère"
+      ],
+      [
+        "2-09",
+        "La Mer en Septembre"
+      ],
+      [
+        "2-10",
+        "Nos Rendez-vous d'Été"
+      ],
+      [
+        "2-11",
+        "Le Vent dans les Cyprès"
+      ],
+      [
+        "2-12",
+        "Si Demain Nous Éloigne"
+      ],
+      [
+        "2-13",
+        "Les Lumières du Port"
+      ],
+      [
+        "2-14",
+        "Je Choisis de Rester"
+      ],
+      [
+        "2-15",
+        "Un Nouveau Matin"
+      ]
+    ]
+  },
+  {
+    "artist": "Patricia Kaas",
+    "name": "Patricia Kaas (Live)",
+    "icon": "🎙️",
+    "songs": [
+      [
+        "3-01",
+        "J'attends de nous (Live)"
+      ]
+    ]
+  }
 ];
 let artistSelected='Velorith',voice=true; const library=$('library'),playerView=$('playerView'),items=$('libraryItems');
 function card(title,subtitle,icon,action){const b=document.createElement('button');b.type='button';b.className='library-card';const a=document.createElement('span');a.className='art';a.textContent=icon;const d=document.createElement('span');d.className='details';const strong=document.createElement('strong');strong.textContent=title;const small=document.createElement('small');small.textContent=subtitle;d.append(strong,small);const arrow=document.createElement('span');arrow.className='chevron';arrow.textContent='›';b.append(a,d,arrow);b.addEventListener('click',action);items.appendChild(b);}
@@ -149,7 +269,7 @@ function namedPath(id,suffix){return (suffix==='.json'?'lyrics/':'audio/')+encod
 const hashes={'1-01':'9c2add26e16e9c7b726c5ff710e9689303dade35ac126036bc405da267d080cf','2-01':'3a6a5543e16e506d074fcee33cd3c25a340a3fefba9b2537a423b27769334f07','3-01':'ae972f6cc36186cbb0678286029dd7ea797214db7a40908b8fb5b61fe13f81c4'};
 const db=new Promise((resolve,reject)=>{const r=indexedDB.open('MyKaraokePrivate',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});db.catch(()=>{});
 async function getFile(key){try{const d=await db;return await new Promise((res,rej)=>{const r=d.transaction('files').objectStore('files').get(key);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}catch(e){return null;}}
-$('privateFiles').onchange=async e=>{const note=$('importNote');try{const d=await db;let count=0;for(const f of [...e.target.files].sort((a,b)=>Number(b.name==='catalog.json')-Number(a.name==='catalog.json'))){let name=f.name;for(const a of albums)for(const [id] of a.songs)for(const suffix of ['.json','.m4a','-karaoke.m4a'])if(name===stemFor(id)+(suffix==='-karaoke.m4a'?' - Karaoke.m4a':suffix))name=id+suffix;for(const [id,h] of Object.entries(hashes))if(name.startsWith(h))name=id+name.slice(h.length);if(name==='catalog.json'){mergeCatalog(JSON.parse(await f.text()));}else if(!/^(?:[123]-\d\d|[a-f0-9]{64})(?:-karaoke)?\.(json|m4a)$/.test(name))continue;await new Promise((res,rej)=>{const t=d.transaction('files','readwrite');t.objectStore('files').put(f,name);t.oncomplete=res;t.onerror=()=>rej(t.error);});count++;}showLibrary('artists');$('importNote').textContent=count+' archivos guardados en este dispositivo.';if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{});}catch(err){note.textContent='Error al guardar: '+err.message;}e.target.value='';};
+$('privateFiles').onchange=async e=>{const note=$('importNote');try{const d=await db;let count=0;for(const f of [...e.target.files].sort((a,b)=>Number(b.name==='catalog.json')-Number(a.name==='catalog.json'))){let name=f.name.normalize('NFC');for(const a of albums)for(const [id] of a.songs)for(const suffix of ['.json','.m4a','-karaoke.m4a'])if(name===stemFor(id)+(suffix==='-karaoke.m4a'?' - Karaoke.m4a':suffix))name=id+suffix;for(const [id,h] of Object.entries(hashes))if(name.startsWith(h))name=id+name.slice(h.length);if(name==='catalog.json'){mergeCatalog(JSON.parse(await f.text()));}else if(!/^(?:[123]-\d\d|[a-f0-9]{64})(?:-karaoke)?\.(json|m4a)$/.test(name))continue;await new Promise((res,rej)=>{const t=d.transaction('files','readwrite');t.objectStore('files').put(f,name);t.oncomplete=res;t.onerror=()=>rej(t.error);});count++;}showLibrary('artists');$('importNote').textContent=count+' archivos guardados en este dispositivo.';if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{});}catch(err){note.textContent='Error al guardar: '+err.message;}e.target.value='';};
 const local=['localhost','127.0.0.1'].includes(location.hostname);
 function mergeCatalog(data){if(!Array.isArray(data))return;for(const g of data){if(!g||typeof g.artist!=='string'||typeof g.name!=='string'||!Array.isArray(g.songs))continue;let album=albums.find(a=>a.artist===g.artist&&a.name===g.name);if(!album){album={artist:g.artist,name:g.name,icon:'🎵',songs:[]};albums.push(album);}for(const x of g.songs){if(!x||typeof x.title!=='string'||!/^(?:[123]-\d\d|[a-f0-9]{64})$/.test(x.id))continue;if(typeof x.fileStem==='string')fileNames.set(x.id,x.fileStem);if(!albums.some(a=>a.songs.some(y=>y[0]===x.id)))album.songs.push([x.id,x.title]);}}}
 async function resource(id,suffix,paths){const f=await getFile(id+suffix);if(f&&!local)return f;for(const path of paths){try{const r=await fetch(path,{cache:'no-store'});if(r.ok)return await r.blob();}catch(e){}}if(f)return f;throw Error('Archivo no disponible');}
@@ -159,7 +279,13 @@ function openSong(id,title,album){currentSong=id;const token=++loadToken;audio.p
 $('voice').onclick=async()=>{if(!currentSong||!audioReady)return;const t=audio.currentTime,playing=!audio.paused;voice=!voice;$('voice').textContent=voice?'🎤 ON':'🎤 OFF';await loadAudio(currentSong,loadToken,t,playing);if(!audioReady){voice=!voice;$('voice').textContent=voice?'🎤 ON':'🎤 OFF';await loadAudio(currentSong,loadToken,t,playing);status.textContent='Importa el instrumental para usar 🎤 OFF';}};
 $('toSongs').addEventListener('click',()=>{++loadToken;showLibrary('songs',albumSelected);});
 showLibrary('artists');
-(async()=>{try{const f=await getFile('catalog.json');if(f)mergeCatalog(JSON.parse(await f.text()));if(local){const r=await fetch('catalog.json',{cache:'no-store'});if(r.ok)mergeCatalog(await r.json());}if(screen==='artists')showLibrary('artists');}catch(e){console.warn('Catalog:',e);}})();
+async function loadNetworkCatalog(){try{const r=await fetch('catalog.json',{cache:'no-store'});if(r.ok)mergeCatalog(await r.json());}catch(e){console.warn('Network catalog:',e);}}
+(async()=>{
+  if(!local)await loadNetworkCatalog();
+  try{const f=await getFile('catalog.json');if(f)mergeCatalog(JSON.parse(await f.text()));}catch(e){console.warn('Private catalog:',e);}
+  if(local)await loadNetworkCatalog();
+  if(screen==='artists')showLibrary('artists');
+})();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
 })();
 </script><script>
