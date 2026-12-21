@@ -1,1 +1,272 @@
-[{"artist": "Patricia Kaas", "name": "Patricia Kaas (Live)", "songs": [{"id": "3-01", "title": "J'attends de nous (Live)", "fileStem": "Patricia Kaas - J'attends de nous (Live)", "track": "11/13"}]}, {"artist": "Velorith", "name": "Les Ruines du Silence", "songs": [{"id": "1-01", "title": "Je t'ai perdu dans la nuit", "fileStem": "Velorith - Je t'ai perdu dans la nuit", "track": "1/10"}, {"id": "1-02", "title": "Le goût du vide", "fileStem": "Velorith - Le goût du vide", "track": "2/10"}, {"id": "1-03", "title": "Brisée en deux", "fileStem": "Velorith - Brisée en deux", "track": "3/10"}, {"id": "1-04", "title": "Ton dernier mensonge", "fileStem": "Velorith - Ton dernier mensonge", "track": "4/10"}, {"id": "1-05", "title": "Les cendres de nous", "fileStem": "Velorith - Les cendres de nous", "track": "5/10"}, {"id": "1-06", "title": "Je n'étais qu'une pause", "fileStem": "Velorith - Je n'étais qu'une pause", "track": "6/10"}, {"id": "1-07", "title": "Silence radio", "fileStem": "Velorith - Silence radio", "track": "7/10"}, {"id": "1-08", "title": "J'ai crié ton nom", "fileStem": "Velorith - J'ai crié ton nom", "track": "8/10"}, {"id": "1-09", "title": "Tu ne reviendras pas", "fileStem": "Velorith - Tu ne reviendras pas", "track": "9/10"}, {"id": "1-10", "title": "Enterre-moi dans tes souvenirs", "fileStem": "Velorith - Enterre-moi dans tes souvenirs", "track": "10/10"}]}, {"artist": "Velorith", "name": "Les Secrets de l'Été", "songs": [{"id": "2-01", "title": "La Route des Oliviers", "fileStem": "Velorith - La Route des Oliviers", "track": "1/15"}, {"id": "2-02", "title": "La Maison aux Volets Bleus", "fileStem": "Velorith - La Maison aux Volets Bleus", "track": "2/15"}, {"id": "2-03", "title": "Le Parfum de Lavande", "fileStem": "Velorith - Le Parfum de Lavande", "track": "3/15"}, {"id": "2-04", "title": "Un Été à Saint-Rémy", "fileStem": "Velorith - Un Été à Saint-Rémy", "track": "4/15"}, {"id": "2-05", "title": "Le Marché du Dimanche", "fileStem": "Velorith - Le Marché du Dimanche", "track": "5/15"}, {"id": "2-06", "title": "L'Homme de la Librairie", "fileStem": "Velorith - L'Homme de la Librairie", "track": "6/15"}, {"id": "2-07", "title": "Les Heures au Soleil", "fileStem": "Velorith - Les Heures au Soleil", "track": "7/15"}, {"id": "2-08", "title": "Une Lettre de Grand-mère", "fileStem": "Velorith - Une Lettre de Grand-mère", "track": "8/15"}, {"id": "2-09", "title": "La Mer en Septembre", "fileStem": "Velorith - La Mer en Septembre", "track": "9/15"}, {"id": "2-10", "title": "Nos Rendez-vous d'Été", "fileStem": "Velorith - Nos Rendez-vous d'Été", "track": "10/15"}, {"id": "2-11", "title": "Le Vent dans les Cyprès", "fileStem": "Velorith - Le Vent dans les Cyprès", "track": "11/15"}, {"id": "2-12", "title": "Si Demain Nous Éloigne", "fileStem": "Velorith - Si Demain Nous Éloigne", "track": "12/15"}, {"id": "2-13", "title": "Les Lumières du Port", "fileStem": "Velorith - Les Lumières du Port", "track": "13/15"}, {"id": "2-14", "title": "Je Choisis de Rester", "fileStem": "Velorith - Je Choisis de Rester", "track": "14/15"}, {"id": "2-15", "title": "Un Nouveau Matin", "fileStem": "Velorith - Un Nouveau Matin", "track": "15/15"}]}]
+[
+  {
+    "artist": "Patricia Kaas",
+    "name": "Patricia Kaas (Live)",
+    "songs": [
+      {
+        "id": "3-01",
+        "title": "J'attends de nous (Live)",
+        "fileStem": "Patricia Kaas - J'attends de nous (Live)",
+        "track": "11/13"
+      }
+    ]
+  },
+  {
+    "artist": "Velorith",
+    "name": "Les Ruines du Silence",
+    "songs": [
+      {
+        "id": "1-01",
+        "title": "Je t'ai perdu dans la nuit",
+        "fileStem": "Velorith - Je t'ai perdu dans la nuit",
+        "track": "1/10"
+      },
+      {
+        "id": "1-02",
+        "title": "Le goût du vide",
+        "fileStem": "Velorith - Le goût du vide",
+        "track": "2/10"
+      },
+      {
+        "id": "1-03",
+        "title": "Brisée en deux",
+        "fileStem": "Velorith - Brisée en deux",
+        "track": "3/10"
+      },
+      {
+        "id": "1-04",
+        "title": "Ton dernier mensonge",
+        "fileStem": "Velorith - Ton dernier mensonge",
+        "track": "4/10"
+      },
+      {
+        "id": "1-05",
+        "title": "Les cendres de nous",
+        "fileStem": "Velorith - Les cendres de nous",
+        "track": "5/10"
+      },
+      {
+        "id": "1-06",
+        "title": "Je n'étais qu'une pause",
+        "fileStem": "Velorith - Je n'étais qu'une pause",
+        "track": "6/10"
+      },
+      {
+        "id": "1-07",
+        "title": "Silence radio",
+        "fileStem": "Velorith - Silence radio",
+        "track": "7/10"
+      },
+      {
+        "id": "1-08",
+        "title": "J'ai crié ton nom",
+        "fileStem": "Velorith - J'ai crié ton nom",
+        "track": "8/10"
+      },
+      {
+        "id": "1-09",
+        "title": "Tu ne reviendras pas",
+        "fileStem": "Velorith - Tu ne reviendras pas",
+        "track": "9/10"
+      },
+      {
+        "id": "1-10",
+        "title": "Enterre-moi dans tes souvenirs",
+        "fileStem": "Velorith - Enterre-moi dans tes souvenirs",
+        "track": "10/10"
+      }
+    ]
+  },
+  {
+    "artist": "Velorith",
+    "name": "Les Secrets de l'Été",
+    "songs": [
+      {
+        "id": "2-01",
+        "title": "La Route des Oliviers",
+        "fileStem": "Velorith - La Route des Oliviers",
+        "track": "1/15"
+      },
+      {
+        "id": "2-02",
+        "title": "La Maison aux Volets Bleus",
+        "fileStem": "Velorith - La Maison aux Volets Bleus",
+        "track": "2/15"
+      },
+      {
+        "id": "2-03",
+        "title": "Le Parfum de Lavande",
+        "fileStem": "Velorith - Le Parfum de Lavande",
+        "track": "3/15"
+      },
+      {
+        "id": "2-04",
+        "title": "Un Été à Saint-Rémy",
+        "fileStem": "Velorith - Un Été à Saint-Rémy",
+        "track": "4/15"
+      },
+      {
+        "id": "2-05",
+        "title": "Le Marché du Dimanche",
+        "fileStem": "Velorith - Le Marché du Dimanche",
+        "track": "5/15"
+      },
+      {
+        "id": "2-06",
+        "title": "L'Homme de la Librairie",
+        "fileStem": "Velorith - L'Homme de la Librairie",
+        "track": "6/15"
+      },
+      {
+        "id": "2-07",
+        "title": "Les Heures au Soleil",
+        "fileStem": "Velorith - Les Heures au Soleil",
+        "track": "7/15"
+      },
+      {
+        "id": "2-08",
+        "title": "Une Lettre de Grand-mère",
+        "fileStem": "Velorith - Une Lettre de Grand-mère",
+        "track": "8/15"
+      },
+      {
+        "id": "2-09",
+        "title": "La Mer en Septembre",
+        "fileStem": "Velorith - La Mer en Septembre",
+        "track": "9/15"
+      },
+      {
+        "id": "2-10",
+        "title": "Nos Rendez-vous d'Été",
+        "fileStem": "Velorith - Nos Rendez-vous d'Été",
+        "track": "10/15"
+      },
+      {
+        "id": "2-11",
+        "title": "Le Vent dans les Cyprès",
+        "fileStem": "Velorith - Le Vent dans les Cyprès",
+        "track": "11/15"
+      },
+      {
+        "id": "2-12",
+        "title": "Si Demain Nous Éloigne",
+        "fileStem": "Velorith - Si Demain Nous Éloigne",
+        "track": "12/15"
+      },
+      {
+        "id": "2-13",
+        "title": "Les Lumières du Port",
+        "fileStem": "Velorith - Les Lumières du Port",
+        "track": "13/15"
+      },
+      {
+        "id": "2-14",
+        "title": "Je Choisis de Rester",
+        "fileStem": "Velorith - Je Choisis de Rester",
+        "track": "14/15"
+      },
+      {
+        "id": "2-15",
+        "title": "Un Nouveau Matin",
+        "fileStem": "Velorith - Un Nouveau Matin",
+        "track": "15/15"
+      }
+    ]
+  },
+  {
+    "artist": "Céline Dion",
+    "name": "Encore un soir (Deluxe Edition)",
+    "songs": [
+      {
+        "id": "50bc50791b1f025e1b56e03c773335ee84cf292ac9d72967135f5240071e6c3e",
+        "title": "Plus qu'ailleurs",
+        "fileStem": "Céline Dion - Plus qu'ailleurs",
+        "track": "1/15"
+      },
+      {
+        "id": "27148f367745ec42f3acab71f2e76b7bfc66f042a53f678b5c5f2aab391c0bf7",
+        "title": "L'étoile",
+        "fileStem": "Céline Dion - L'étoile",
+        "track": "2/15"
+      },
+      {
+        "id": "26586c1b0be97e195a63b93cf350128870a48ded99072bfe50a0d825d74ce37e",
+        "title": "Ma faille",
+        "fileStem": "Céline Dion - Ma faille",
+        "track": "3/15"
+      },
+      {
+        "id": "027951720bf90845956187dcfd97c2027d27e6d18a9532ab088428b7f526a948",
+        "title": "Encore un soir",
+        "fileStem": "Céline Dion - Encore un soir",
+        "track": "4/15"
+      },
+      {
+        "id": "3bc61bb7594bafd91af6fa398e59fa0758783714e5281213f87f10e76b2527f3",
+        "title": "Je nous veux",
+        "fileStem": "Céline Dion - Je nous veux",
+        "track": "5/15"
+      },
+      {
+        "id": "67df864da0dae5a9b6c97be75f88f0a453317f5c4e065098b96b32262bb1e8b2",
+        "title": "Les yeux au ciel",
+        "fileStem": "Céline Dion - Les yeux au ciel",
+        "track": "6/15"
+      },
+      {
+        "id": "9d1509ad29d4c83ccb30cfa204feb695cf3a2177410fe8ae72ac36c34102d529",
+        "title": "Si c'était à refaire",
+        "fileStem": "Céline Dion - Si c'était à refaire",
+        "track": "7/15"
+      },
+      {
+        "id": "fb1f0863f788f778a9befd263ad4dbda12a0cee48265691fcacf47b16dc54306",
+        "title": "Ordinaire",
+        "fileStem": "Céline Dion - Ordinaire",
+        "track": "8/15"
+      },
+      {
+        "id": "837d9290091f9a6a141d3b052bd8cd3ced867aedb235a4b05fde3f145664462c",
+        "title": "Tu sauras",
+        "fileStem": "Céline Dion - Tu sauras",
+        "track": "9/15"
+      },
+      {
+        "id": "ca379fc7f611bb21ef44a2f0a236565d33f8d864530c2d31a327cf6f9ca2bb9e",
+        "title": "Toutes ces choses",
+        "fileStem": "Céline Dion - Toutes ces choses",
+        "track": "10/15"
+      },
+      {
+        "id": "84279de0db8d1b51278ca592fe58839ad3c9142c60822db5fb16355e32f194d1",
+        "title": "Le bonheur en face",
+        "fileStem": "Céline Dion - Le bonheur en face",
+        "track": "11/15"
+      },
+      {
+        "id": "68c56298b95a388d94533e17f92294a979476f8a00685554078c5ab2169d1163",
+        "title": "À la plus haute branche",
+        "fileStem": "Céline Dion - À la plus haute branche",
+        "track": "12/15"
+      },
+      {
+        "id": "435f3374cc912327300767b959da56b31caf00f36d9507775e973841d94cb14a",
+        "title": "À vous",
+        "fileStem": "Céline Dion - À vous",
+        "track": "13/15"
+      },
+      {
+        "id": "36dbc878134bde080bf5c9f37b388d7d6aac5378d0d75f6440b174a4d2f27cb1",
+        "title": "Ma force",
+        "fileStem": "Céline Dion - Ma force",
+        "track": "14/15"
+      },
+      {
+        "id": "3214c8d93cda66ee1289c8a627d0c6488074e6792e8f89c9f97e216e182091cc",
+        "title": "Trois heures vingt (remasterisée)",
+        "fileStem": "Céline Dion - Trois heures vingt (remasterisée)",
+        "track": "15/15"
+      }
+    ]
+  }
+]
